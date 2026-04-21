@@ -1,0 +1,54 @@
+# mTSP Project
+
+Proiect pentru problema Multiple Traveling Salesman Problem (mTSP), bazat pe instanțe benchmark din TSPLIB.
+
+## Obiectiv
+
+Scopul proiectului este implementarea si compararea a doua strategii pentru rezolvarea problemei mTSP:
+- implementarea a minimum două strategii,
+- motivarea alegerilor de design,
+- testarea pe benchmark-uri și raportarea rezultatelor.
+
+## Date folosite
+
+Instantele utilizate provin din TSPLIB si sunt descarcate din:
+- `eil51.tsp`
+- `berlin52.tsp`
+- `eil76.tsp`
+- `rat99.tsp`
+
+In cadrul proiectului, fiecare instanta TSP este transformata intr-o instanta MTSP prin:
+- alegerea unui numar `m` de salesmen,
+- considerarea nodului 1 drept depozit.
+
+
+
+Prima strategie construita in proiect este o euristică greedy. Ideea este urmatoarea:
+- fiecare salesman porneste din depozit;
+- la fiecare pas, pentru ruta curenta se alege cel mai apropiat oras inca nevizitat;
+- procesul continua pana cand toate orasele sunt distribuite;
+- la final, fiecare ruta se inchide prin intoarcerea in depozit.
+
+Avantaje:
+- implementare simpla;
+- timp de executie mic;
+- produce rapid o solutie fezabila.
+
+Limitari:
+- poate genera solutii dezechilibrate;
+- alegerea locala nu garanteaza cost total mic;
+- poate fi îmbunatatita ulterior prin optimizare locala.
+
+AeaProj/
+│
+├── data/
+│   ├── eil51.tsp
+│   ├── berlin52.tsp
+│   ├── eil76.tsp
+│   └── rat99.tsp
+│
+├── reader.py
+├── greedy.py
+├── utils.py
+├── main.py
+└── README.md
