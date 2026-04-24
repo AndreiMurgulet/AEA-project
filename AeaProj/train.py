@@ -15,9 +15,9 @@ from neurolkh import _normalise_coords
 CHECKPOINT = Path(__file__).parent / "neurolkh_model.pt"
 
 # --- Hyperparameters ----------------------------------------------------------
-N_NODES     = 75     # noduri per instanta (mai aproape de benchmark-uri: 51-99)
+N_NODES     = 75
 M_SALESMEN  = 3
-N_INSTANCES = 5000   # instante generate (LKH rulat o singura data pe fiecare)
+N_INSTANCES = 5000
 BATCH_SIZE  = 16
 N_EPOCHS    = 100
 LR          = 1e-4

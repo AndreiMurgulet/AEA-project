@@ -1,4 +1,3 @@
-"""Evaluate and compare all three strategies on the TSPLIB benchmark instances."""
 from __future__ import annotations
 
 import time

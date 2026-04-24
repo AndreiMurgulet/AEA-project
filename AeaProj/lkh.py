@@ -58,7 +58,7 @@ def _or_opt_single(routes: List[List[int]], dist: List[List[int]],
 
                 for r_dst in range(len(routes)):
                     if r_dst == r_src:
-                        continue  # inter-route only; intra-route handled by 2-opt
+                        continue  # inter-route only  intra-route handled by 2-opt
                     dst = routes[r_dst]
                     for q in range(len(dst) - 1):
                         insertion_cost = (dist[dst[q]][city] + dist[city][dst[q + 1]]

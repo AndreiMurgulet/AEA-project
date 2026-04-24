@@ -24,7 +24,7 @@ def run(strategy_name: str, fn, instance):
 
 
 def main():
-    instance = read_tsplib_file("data/ch150.tsp", m=3)
+    instance = read_tsplib_file("data/eil51.tsp", m = 3)
 
     print(f"Instanta: {instance.name}")
     print(f"Numar orase: {instance.dimension}")
